@@ -1,0 +1,6 @@
+datos/*.csv
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+.DS_Store
